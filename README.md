@@ -33,6 +33,16 @@ Open [http://localhost:3000](http://localhost:3000) in your browser to see the r
 
 This Next.js project uses the [App Router](https://nextjs.org/docs/app) and [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
 
+## API URL
+
+The rights data is fetched from a PostgREST API. Its default base URL is defined in `lib/api-url.ts` and can be overridden with `NEXT_PUBLIC_API_URL`, e.g. in `.env.local`:
+
+```bash
+NEXT_PUBLIC_API_URL=https://api.geohistoricaldata.org/digikar
+```
+
+The value is inlined at build time: restart `pnpm dev` or rebuild after changing it. For Docker, pass it with `docker build --build-arg NEXT_PUBLIC_API_URL=<url> -t digikar .`.
+
 ## Building and deployment
 
 At the moment of writing every push to the remote `production` (a gitlab instance), triggers a rebuild of the production website. A second mirror of this repository, for long-time access, is the github repo [ifl-geovis/DigiKAR](https://github.com/ifl-geovis/DigiKAR).

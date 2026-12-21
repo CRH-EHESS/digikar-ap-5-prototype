@@ -29,6 +29,10 @@ ENV CURL_CA_BUNDLE=/etc/ssl/certs/ca-certificates.crt
 # Disable next.js telemetry during the build.
 ENV NEXT_TELEMETRY_DISABLED=1
 
+# Optional API base URL, inlined at build time (default: see lib/api-url.ts)
+ARG NEXT_PUBLIC_API_URL
+ENV NEXT_PUBLIC_API_URL=$NEXT_PUBLIC_API_URL
+
 RUN \
   if [ -f yarn.lock ]; then yarn run build; \
   elif [ -f package-lock.json ]; then npm run build; \

@@ -2,6 +2,7 @@ import {
   TimeRange,
   useRightsExplorerContext,
 } from "@/components/RightsExplorer/RightsExplorerContext";
+import { API_URL } from "@/lib/api-url";
 import fetcher from "@/lib/fetcher";
 import {
   PlacePropertiesWithPerspectives,
@@ -34,7 +35,7 @@ export default function useRightData(
   data?: FeatureCollection<Point, PlacePropertiesWithPerspectives>;
   error: boolean;
 } {
-  const url = "https://dgk-api.mixed3d.net/rpc/orte.geojson";
+  const url = `${API_URL}/rpc/orte.geojson`;
 
   const { showIndividuals } = useRightsExplorerContext();
   const rightHolderType = showIndividuals ? "Person" : "Körperschaft";

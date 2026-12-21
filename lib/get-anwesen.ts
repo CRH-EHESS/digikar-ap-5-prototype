@@ -1,3 +1,4 @@
+import { API_URL } from "@/lib/api-url";
 import { RightWithPerspectives } from "@/types/PlaceProperties";
 import { FeatureCollection, Point } from "geojson";
 
@@ -10,9 +11,7 @@ const category = new Map<string, string>([
 
 export const getAnwesen = async () => {
   try {
-    const response = await fetch(
-      "https://dgk-api.mixed3d.net/anwesen.geojson",
-    );
+    const response = await fetch(`${API_URL}/anwesen.geojson`);
     if (!response.ok) {
       throw new Error(
         `PostgREST error: ${response.status} ${response.statusText}`,

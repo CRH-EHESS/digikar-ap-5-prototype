@@ -1,4 +1,5 @@
 "use client";
+import { API_URL } from "@/lib/api-url";
 import fetcher from "@/lib/fetcher";
 import { Changelog } from "@/types/Changelog";
 import useSWRImmutable from "swr/immutable";
@@ -8,7 +9,7 @@ import MarkdownRenderer from "./MarkdownRenderer";
 
 export default function ChangelogClient() {
   const { data, error, isLoading } = useSWRImmutable<Changelog[]>(
-    "https://dgk-api.mixed3d.net/changelog?order=date.desc",
+    `${API_URL}/changelog?order=date.desc`,
     fetcher,
   );
 

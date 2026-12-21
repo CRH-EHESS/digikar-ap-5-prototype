@@ -1,5 +1,6 @@
 "use client";
 
+import { API_URL } from "@/lib/api-url";
 import fetcher from "@/lib/fetcher";
 import { localeDe } from "@/lib/format";
 import {
@@ -31,7 +32,7 @@ const RightDetails = () => {
   const { data, isLoading } = useSWRImmutable<
     Awaited<RightViewPlaceJoin[] | PostgRESTError>
   >(
-    `https://dgk-api.mixed3d.net/orte?select=*,${detailInfo?.attribute}(*)&id=eq.${detailInfo?.place}&limit=1&${detailInfo?.attribute}.rightholder_type=eq.${rightHolderType}`,
+    `${API_URL}/orte?select=*,${detailInfo?.attribute}(*)&id=eq.${detailInfo?.place}&limit=1&${detailInfo?.attribute}.rightholder_type=eq.${rightHolderType}`,
     fetcher,
   );
 

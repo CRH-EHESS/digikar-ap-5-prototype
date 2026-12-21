@@ -1,5 +1,6 @@
 "use client";
 
+import { API_URL } from "@/lib/api-url";
 import fetcher from "@/lib/fetcher";
 import { Point } from "geojson";
 import { LngLat } from "maplibre-gl";
@@ -22,7 +23,7 @@ const SearchBar = () => {
 
   const { rightsMap } = useMap();
   const { data, isLoading, error } = useSWRImmutable<Place[]>(
-    `https://dgk-api.mixed3d.net/orte?geometry=not.is.null&in_sample_regions=is.true&order=label.asc&label=ilike.*${searchValue}*`,
+    `${API_URL}/orte?geometry=not.is.null&in_sample_regions=is.true&order=label.asc&label=ilike.*${searchValue}*`,
     fetcher,
   );
   useEffect(() => {
