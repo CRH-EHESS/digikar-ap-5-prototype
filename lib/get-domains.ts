@@ -2,7 +2,7 @@ import { RightholderEntity } from "@/types/PlaceProperties";
 import { interpolateHslLong } from "d3";
 
 export const getTopLevelDomain = async () => {
-  const url = "https://api.geohistoricaldata.org/digikar/all_top_levels";
+  const url = "https://dgk-api.mixed3d.net/all_top_levels";
   try {
     const response = await fetch(url);
     if (!response.ok) {
@@ -24,7 +24,7 @@ export const getTopLevelDomain = async () => {
 };
 
 export const getIndividualsDomain = async (type: RightholderEntity) => {
-  const url = `https://api.geohistoricaldata.org/digikar/all_individuals?rightholder_type=eq.${type}`;
+  const url = `https://dgk-api.mixed3d.net/all_individuals?rightholder_type=eq.${type}`;
   try {
     const response = await fetch(url);
     if (!response.ok) {

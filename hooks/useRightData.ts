@@ -34,7 +34,7 @@ export default function useRightData(
   data?: FeatureCollection<Point, PlacePropertiesWithPerspectives>;
   error: boolean;
 } {
-  const url = "https://api.geohistoricaldata.org/digikar/rpc/orte.geojson";
+  const url = "https://dgk-api.mixed3d.net/rpc/orte.geojson";
 
   const { showIndividuals } = useRightsExplorerContext();
   const rightHolderType = showIndividuals ? "Person" : "Körperschaft";

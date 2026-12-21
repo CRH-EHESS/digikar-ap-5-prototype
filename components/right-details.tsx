@@ -31,7 +31,7 @@ const RightDetails = () => {
   const { data, isLoading } = useSWRImmutable<
     Awaited<RightViewPlaceJoin[] | PostgRESTError>
   >(
-    `https://api.geohistoricaldata.org/digikar/orte?select=*,${detailInfo?.attribute}(*)&id=eq.${detailInfo?.place}&limit=1&${detailInfo?.attribute}.rightholder_type=eq.${rightHolderType}`,
+    `https://dgk-api.mixed3d.net/orte?select=*,${detailInfo?.attribute}(*)&id=eq.${detailInfo?.place}&limit=1&${detailInfo?.attribute}.rightholder_type=eq.${rightHolderType}`,
     fetcher,
   );
 

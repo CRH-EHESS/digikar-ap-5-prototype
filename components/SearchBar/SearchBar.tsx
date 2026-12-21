@@ -22,7 +22,7 @@ const SearchBar = () => {
 
   const { rightsMap } = useMap();
   const { data, isLoading, error } = useSWRImmutable<Place[]>(
-    `https://api.geohistoricaldata.org/digikar/orte?geometry=not.is.null&in_sample_regions=is.true&order=label.asc&label=ilike.*${searchValue}*`,
+    `https://dgk-api.mixed3d.net/orte?geometry=not.is.null&in_sample_regions=is.true&order=label.asc&label=ilike.*${searchValue}*`,
     fetcher,
   );
   useEffect(() => {

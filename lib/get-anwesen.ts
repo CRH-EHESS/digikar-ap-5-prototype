@@ -11,7 +11,7 @@ const category = new Map<string, string>([
 export const getAnwesen = async () => {
   try {
     const response = await fetch(
-      "https://api.geohistoricaldata.org/digikar/anwesen.geojson",
+      "https://dgk-api.mixed3d.net/anwesen.geojson",
     );
     if (!response.ok) {
       throw new Error(

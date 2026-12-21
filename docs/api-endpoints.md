@@ -9,7 +9,7 @@ This document describes main API endpoints for rights data in the DigiKAR projec
 - **TypeScript type:** `RightView` (see `types/RightView.ts`)
 - **Typical API usage:**
   `/orte?select=*,<right>(*)`
-- **Example API call:** [/orte?select=_,grundherrschaft(_)&limit=3](<https://api.geohistoricaldata.org/digikar/orte?select=*,grundherrschaft(*)&limit=3>)
+- **Example API call:** [/orte?select=_,grundherrschaft(_)&limit=3](<https://dgk-api.mixed3d.net/orte?select=*,grundherrschaft(*)&limit=3>)
 - **Shape:** Array of objects, for every source at a certain place at a certain time
 - **Purpose:**
   - Provides a detailed, per-source, per-place view for in-depth queries.
@@ -60,7 +60,7 @@ This document describes main API endpoints for rights data in the DigiKAR projec
 
 - **Shape:** Array of objects, each representing a source for a certain place at a certain time.
 - **API Usage:** `/rpc/orte.geojson/orte?select=\*`
-- **Example API call:** [/rpc/orte.geojson?bbox={12.031,13.10,50.56,50.80}&select=_,kollatur_summary(_)&in_sample_regions=is.true](<https://api.geohistoricaldata.org/digikar/rpc/orte.geojson?bbox={12.031,13.10,50.56,50.80}&select=*,kollatur_summary(*)&in_sample_regions=is.true>)
+- **Example API call:** [/rpc/orte.geojson?bbox={12.031,13.10,50.56,50.80}&select=_,kollatur_summary(_)&in_sample_regions=is.true](<https://dgk-api.mixed3d.net/rpc/orte.geojson?bbox={12.031,13.10,50.56,50.80}&select=*,kollatur_summary(*)&in_sample_regions=is.true>)
 - **Use Cases:**  
   Retrieve information based on location. The endpoint executes a RPC (_Remote Procedure Call_) allowing to filter spatially by a bounding box (e.g. based on the current map view).
 - **Features:**
@@ -101,4 +101,4 @@ This document describes main API endpoints for rights data in the DigiKAR projec
 ## References
 
 - See `types/RightView.ts` for full type definitions.
-- API: [api.geohistoricaldata.org/digikar/](https://api.geohistoricaldata.org/digikar/)
+- API: [dgk-api.mixed3d.net/](https://dgk-api.mixed3d.net/)
