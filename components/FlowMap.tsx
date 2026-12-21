@@ -2,6 +2,7 @@
 
 import { Feature, FeatureCollection, LineString } from "geojson";
 import { FC, useCallback, useMemo, useState } from "react";
+import "@/lib/maplibre-worker";
 import "maplibre-gl/dist/maplibre-gl.css";
 import Map, {
   NavigationControl,

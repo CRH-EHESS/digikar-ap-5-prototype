@@ -1,6 +1,6 @@
 "use client";
 
-import { MapLayerMouseEvent } from "maplibre-gl";
+import { MapLayerMouseEvent, setWorkerUrl } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { FC, useCallback, useState } from "react";
 import Map, {
@@ -19,6 +19,8 @@ import SnowFlakeLayer from "./SnowflakeLayer";
 type Props = {
   mapStyle: StyleSpecification;
 };
+
+setWorkerUrl("/maplibre/maplibre-gl-worker.mjs");
 
 const RightsMap: FC<Props> = ({ mapStyle }) => {
   const { rightsMap } = useMap();

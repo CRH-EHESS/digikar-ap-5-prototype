@@ -22,6 +22,7 @@ import bbox from "@turf/bbox";
 import { rollup } from "d3";
 import { Feature, FeatureCollection, Point } from "geojson";
 import { LngLatBounds, StyleSpecification } from "maplibre-gl";
+import "@/lib/maplibre-worker";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { FC, useMemo, useState } from "react";
 import Map, { Marker, NavigationControl } from "react-map-gl/maplibre";

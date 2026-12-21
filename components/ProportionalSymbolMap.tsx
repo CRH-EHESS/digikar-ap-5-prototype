@@ -10,6 +10,7 @@ import {
   MapLayerMouseEvent,
   StyleSpecification,
 } from "maplibre-gl";
+import "@/lib/maplibre-worker";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { FC, useCallback, useMemo, useState } from "react";
 import Map, { Layer, NavigationControl, Source } from "react-map-gl/maplibre";

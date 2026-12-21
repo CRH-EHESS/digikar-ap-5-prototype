@@ -9,6 +9,7 @@ import bbox from "@turf/bbox";
 import { featureCollection } from "@turf/helpers";
 import { Feature, LineString } from "geojson";
 import { LngLatBounds, StyleSpecification } from "maplibre-gl";
+import "@/lib/maplibre-worker";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { FC, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { LuUserRound } from "react-icons/lu";

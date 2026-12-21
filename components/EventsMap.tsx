@@ -3,6 +3,7 @@
 import { max, scaleOrdinal, scaleSqrt } from "d3";
 import { schemeObservable10 } from "d3-scale-chromatic";
 import { Feature, Point } from "geojson";
+import "@/lib/maplibre-worker";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { FC, useMemo } from "react";
 

@@ -1,6 +1,7 @@
 "use client";
 
 import { Feature, FeatureCollection, GeoJsonProperties, Point } from "geojson";
+import "@/lib/maplibre-worker";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { FC, useCallback, useState } from "react";
 import Map, {
