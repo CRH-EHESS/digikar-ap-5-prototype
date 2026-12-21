@@ -1,5 +1,7 @@
 # DigiKAR Prototype
 
+> This project continues the work of [Jakob Listabarth](https://jakoblistabarth.com/) ([@jakoblistabarth](https://github.com/jakoblistabarth)), who created the original application as part of the [DigiKAR project](https://digikar.eu/).
+
 This is a [Next.js](https://nextjs.org/) interactive cartographic prototype, bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app), for the DigiKAR project.
 
 ## Development
